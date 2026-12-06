@@ -1,0 +1,11 @@
+langchain-core>=0.3
+langchain-postgres>=0.0.12
+langchain-huggingface>=0.1
+sentence-transformers>=3.0
+torch
+fastapi>=0.110
+uvicorn>=0.29
+psycopg[binary]>=3.2
+numpy>=1.26
+pytest>=8.0
+httpx>=0.27
